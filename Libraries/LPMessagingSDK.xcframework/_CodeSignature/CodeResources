@@ -39,7 +39,7 @@
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/Info.plist</key>
 		<data>
-		IBRtH/oBvuA8qU5cfVqQ1VHDzTs=
+		W4b58HZHAtGWOplAZM2RohyN+Fc=
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/InputTextView.nib</key>
 		<data>
@@ -55,7 +55,7 @@
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/LPConsumerDataModel.momd/LPConsumerDataModel.omo</key>
 		<data>
-		u7FS9rkZhhiC2HlT6suBf75/Xcs=
+		seG0aiAH7rJPv7DFMmBn7JH3RLg=
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/LPConsumerDataModel.momd/VersionInfo.plist</key>
 		<data>
@@ -71,7 +71,7 @@
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/LPMessagingSDK</key>
 		<data>
-		OyXll1DziksnVMq0HmamrUB4ZfE=
+		i++RGd71iCPWo0r3MHtagBfSryg=
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/LPMessagingSDK.storyboardc/ConversationViewController.nib</key>
 		<data>
@@ -127,7 +127,7 @@
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		P5YJbHKIlEOBhFirGf3vhgufrJk=
+		kLENvsVuYaPLLIP3vobFKJ3fP74=
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -335,7 +335,7 @@
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		zDq6R9t9YpFbPMEQN+LhsLjhHGA=
+		6R2svdRGIW159mcVEn9f4JFNUQ4=
 		</data>
 		<key>ios-arm64/LPMessagingSDK.framework/ar.lproj/LPLocalizable.strings</key>
 		<dict>
@@ -794,7 +794,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Info.plist</key>
 		<data>
-		rEuHXiXJvP5vTO99XIkJw9cDQLc=
+		JP8Pa2yFYviJ40nQQyEAlIYZgIA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/InputTextView.nib</key>
 		<data>
@@ -810,7 +810,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/LPConsumerDataModel.momd/LPConsumerDataModel.omo</key>
 		<data>
-		u7FS9rkZhhiC2HlT6suBf75/Xcs=
+		seG0aiAH7rJPv7DFMmBn7JH3RLg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/LPConsumerDataModel.momd/VersionInfo.plist</key>
 		<data>
@@ -826,7 +826,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/LPMessagingSDK</key>
 		<data>
-		4lRe9PZbI19m6E6vl8Riy5KJAsM=
+		JfjB5b7oa+cnYGvrQSBN3rP8+W0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/LPMessagingSDK.storyboardc/ConversationViewController.nib</key>
 		<data>
@@ -882,7 +882,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		IeTRdGNp+Roep1p3VK1kdZUXiu8=
+		54qfPdcnWy9/H6B/+mW7kHMu7kc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -898,7 +898,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		IeTRdGNp+Roep1p3VK1kdZUXiu8=
+		54qfPdcnWy9/H6B/+mW7kHMu7kc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -1106,7 +1106,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Ik6O2wo535dK/qJwyXGinsVXKXs=
+		swQiwaVWKQS/xOJFqRgtmAVxWvo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/ar.lproj/LPLocalizable.strings</key>
 		<dict>
@@ -1588,7 +1588,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			E5rN2jXUdt2s+yfyXEyqt+0ZvNLw6191n7pRG3PKx8I=
+			mXspM7nLj246AhkRuNTLTGbGPY432CjjhVtwuJ5S6HE=
 			</data>
 		</dict>
 		<key>ios-arm64/LPMessagingSDK.framework/InputTextView.nib</key>
@@ -1616,7 +1616,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EIDgxIUxwebj8nR/FN28yj5s7WYS2L6SMEyrKFxb36w=
+			VWzi5cFPh1qloInGDr1xzwZFRMLSXqOCNukp0IbnvFY=
 			</data>
 		</dict>
 		<key>ios-arm64/LPMessagingSDK.framework/LPConsumerDataModel.momd/VersionInfo.plist</key>
@@ -1644,7 +1644,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZK6yS7I0YpqDiQ9kDUHLB/m+XxoKZSmJWTYvb9jfb+g=
+			/6/m0OihdxmmI3eKX+GS7yXb8UXYw8u5vBN0hLN/UZA=
 			</data>
 		</dict>
 		<key>ios-arm64/LPMessagingSDK.framework/LPMessagingSDK.storyboardc/ConversationViewController.nib</key>
@@ -1742,7 +1742,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iZsTk7qa/iPUn3Ba9GR+XLlqS8/N5zoiyVzWzyTs5VQ=
+			WaDMT69d+BTFWapM0yl3CGySuLwhj2Ujza7LLuXN9nM=
 			</data>
 		</dict>
 		<key>ios-arm64/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -2106,7 +2106,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7RF4hnvPFHNsg6DyM6C1k5/W3YSwFTQM/I2clIr9BF0=
+			FgVG/+sgmhSeDFagrvOLvNrzhZ5L43ehkobXv6+GIA4=
 			</data>
 		</dict>
 		<key>ios-arm64/LPMessagingSDK.framework/ar.lproj/LPLocalizable.strings</key>
@@ -2592,7 +2592,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HIcJLBKAIDSOB59JO8oo/lrjjuZg2FCTqxCXwYEbALc=
+			lIIv59QRZoAgRA/XhPe20pXTAG2oGt10Q+P0Ck7CE5Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/InputTextView.nib</key>
@@ -2620,7 +2620,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EIDgxIUxwebj8nR/FN28yj5s7WYS2L6SMEyrKFxb36w=
+			VWzi5cFPh1qloInGDr1xzwZFRMLSXqOCNukp0IbnvFY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/LPConsumerDataModel.momd/VersionInfo.plist</key>
@@ -2648,7 +2648,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mnsAD0qCjAd3GpNH4FxFoBUhNQF1GGQc9pMYGWxbkz8=
+			fFg3aGiu74xDbQlk0jFIo6k5uYECZrdqRgvbWYscK/E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/LPMessagingSDK.storyboardc/ConversationViewController.nib</key>
@@ -2746,7 +2746,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cLkWM+A6H62gki6okG4WgpVSkkTcueRGr9bqPxMPkTM=
+			E1qrEqh92rBQGQOP4NvV6K43B2tSjRh1EGQZ6tK0mYc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -2774,7 +2774,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cLkWM+A6H62gki6okG4WgpVSkkTcueRGr9bqPxMPkTM=
+			E1qrEqh92rBQGQOP4NvV6K43B2tSjRh1EGQZ6tK0mYc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/Modules/LPMessagingSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -3138,7 +3138,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2RQrGqScxsNUlY/wAU0LpgSv0QAg2ONxvjXA85k8MJE=
+			6R5BOmBsACbeLABzbBkX0o46vz41WWTk+o63D2rsbWo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/LPMessagingSDK.framework/ar.lproj/LPLocalizable.strings</key>
