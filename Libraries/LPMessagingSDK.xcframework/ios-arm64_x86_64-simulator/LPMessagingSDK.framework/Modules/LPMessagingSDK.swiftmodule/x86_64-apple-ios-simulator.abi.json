@@ -224508,6 +224508,90 @@
       "value": "[]"
     },
     {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "Array",
+      "offset": 8309,
+      "length": 166,
+      "value": "[0x30, 0x82, 0x01, 0x22, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x01, 0x0f, 0x00]"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "Array",
+      "offset": 8648,
+      "length": 166,
+      "value": "[0x30, 0x82, 0x02, 0x22, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x02, 0x0f, 0x00]"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9244,
+      "length": 4,
+      "value": "2048"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9277,
+      "length": 4,
+      "value": "3072"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "Array",
+      "offset": 9288,
+      "length": 190,
+      "value": "[0x30, 0x82, 0x01, 0xa2, 0x30, 0x0d, 0x06, 0x09, 0x2a, 0x86, 0x48, 0x86, 0xf7, 0x0d, 0x01, 0x01, 0x01, 0x05, 0x00, 0x03, 0x82, 0x01, 0x8f, 0x00]"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9493,
+      "length": 4,
+      "value": "4096"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9589,
+      "length": 3,
+      "value": "256"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "Array",
+      "offset": 9599,
+      "length": 218,
+      "value": "[0x30, 0x59, 0x30, 0x13, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01, 0x06, 0x08, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x03, 0x01, 0x07, 0x03, 0x42, 0x00]"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9832,
+      "length": 3,
+      "value": "384"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "Array",
+      "offset": 9842,
+      "length": 184,
+      "value": "[0x30, 0x76, 0x30, 0x10, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01, 0x06, 0x05, 0x2b, 0x81, 0x04, 0x00, 0x22, 0x03, 0x62, 0x00]"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10041,
+      "length": 3,
+      "value": "521"
+    },
+    {
+      "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/CertificatePinner.swift",
+      "kind": "Array",
+      "offset": 10051,
+      "length": 212,
+      "value": "[0x30, 0x81, 0x9b, 0x30, 0x10, 0x06, 0x07, 0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01, 0x06, 0x05, 0x2b, 0x81, 0x04, 0x00, 0x23, 0x03, 0x81, 0x86, 0x00]"
+    },
+    {
       "filePath": "\/Users\/gkarahan\/Documents\/Workspace\/iOS\/Untouched_Maker\/LPMessagingSDKMaker\/Submodule\/LPMessagingSDKiOS\/LPMessagingSDK\/Telemetry\/LPTraceSpanCollector.swift",
       "kind": "IntegerLiteral",
       "offset": 583,

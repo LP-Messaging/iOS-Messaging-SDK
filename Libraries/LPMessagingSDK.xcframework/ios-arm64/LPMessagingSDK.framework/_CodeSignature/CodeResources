@@ -34,7 +34,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		IBRtH/oBvuA8qU5cfVqQ1VHDzTs=
+		W4b58HZHAtGWOplAZM2RohyN+Fc=
 		</data>
 		<key>InputTextView.nib</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>LPConsumerDataModel.momd/LPConsumerDataModel.omo</key>
 		<data>
-		u7FS9rkZhhiC2HlT6suBf75/Xcs=
+		seG0aiAH7rJPv7DFMmBn7JH3RLg=
 		</data>
 		<key>LPConsumerDataModel.momd/VersionInfo.plist</key>
 		<data>
@@ -118,7 +118,7 @@
 		</data>
 		<key>Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		P5YJbHKIlEOBhFirGf3vhgufrJk=
+		kLENvsVuYaPLLIP3vobFKJ3fP74=
 		</data>
 		<key>Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -134,7 +134,7 @@
 		</data>
 		<key>Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		edpRsxHhH/8BiP0fjRVKKnz+Q10=
+		r+09UWt/HGKVo/C5fEvClviwp1A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -827,7 +827,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EIDgxIUxwebj8nR/FN28yj5s7WYS2L6SMEyrKFxb36w=
+			VWzi5cFPh1qloInGDr1xzwZFRMLSXqOCNukp0IbnvFY=
 			</data>
 		</dict>
 		<key>LPConsumerDataModel.momd/VersionInfo.plist</key>
@@ -946,7 +946,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iZsTk7qa/iPUn3Ba9GR+XLlqS8/N5zoiyVzWzyTs5VQ=
+			WaDMT69d+BTFWapM0yl3CGySuLwhj2Ujza7LLuXN9nM=
 			</data>
 		</dict>
 		<key>Modules/LPMessagingSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -974,7 +974,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sqCbKPojE2ybfkx+fkHjt47Trc8x1ge2fIONbokWE50=
+			iBgBDhJt/S20qWs0rL1JMVEWC7h9bDRcY3qnk/Ye+sA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
